@@ -2,6 +2,6 @@
 
 * Re-write the way custom hosts learn about their IP: it should be read from /tmp/db.topo
 
-* Patch IPNet/TopologyDB so that it keeps track as well of the link properties such as: bandwidth, delay, jitter...
-
 * Extend Fibbing CLI so that we can send flow orchestration commands to the TrafficGenerator host.
+
+* Improve trafficGenerator so that it works with ipaddress library
